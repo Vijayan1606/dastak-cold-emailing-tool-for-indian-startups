@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+  .sky-hero-gradient {
+    background: linear-gradient(
+      180deg,
+      #dbeafe 0%,
+      #eff6ff 42%,
+      #fff7ed 82%,
+      #ffffff 100%
+    );
+  }
+
+  .sky-frame-gradient {
+    background: linear-gradient(
+      135deg,
+      rgba(147, 197, 253, 0.35) 0%,
+      rgba(224, 242, 254, 0.5) 50%,
+      rgba(253, 186, 116, 0.3) 100%
+    );
+  }
+}
